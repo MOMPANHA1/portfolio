@@ -8,7 +8,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
   <section id="experience" class="section bg-surface/60">
     <div class="container-page">
       <SectionHeading
-        eyebrow="Work Experience"
+        index="03" eyebrow="Work Experience"
         title="Where I've put my skills to work."
       />
 
@@ -25,7 +25,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
           <article class="card card-hover p-6 sm:p-8">
             <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
               <div>
-                <h3 class="font-display text-2xl font-medium">{{ job.role }}</h3>
+                <h3 class="font-display text-2xl font-bold">{{ job.role }}</h3>
                 <p class="mt-1 text-base font-semibold text-accent">{{ job.company }}</p>
               </div>
               <div class="flex flex-col gap-1.5 text-sm text-ink-soft sm:items-end">
@@ -48,7 +48,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
             </ul>
 
             <ul v-if="job.stack?.length" class="mt-6 flex flex-wrap gap-2 border-t border-line pt-5" aria-label="Technologies used">
-              <li v-for="t in job.stack" :key="t" class="chip">{{ t }}</li>
+              <li v-for="t in job.stack" :key="t" class="tag">{{ t }}</li>
             </ul>
           </article>
         </li>

@@ -37,7 +37,7 @@ defineProps({
       <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{{ project.description }}</p>
 
       <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Technologies">
-        <li v-for="t in project.tech" :key="t" class="rounded-md bg-bg px-2.5 py-1 text-xs font-medium text-ink-soft">
+        <li v-for="t in project.tech" :key="t" class="tag">
           {{ t }}
         </li>
       </ul>

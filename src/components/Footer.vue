@@ -15,11 +15,11 @@ const socials = computed(() => personal.socials.filter((s) => s.url))
       <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <a href="#home" class="inline-flex items-center gap-2.5" @click.prevent="scrollToSection('home')">
-            <span class="grid h-9 w-9 place-items-center rounded-xl bg-ink font-display text-sm font-semibold text-bg">MP</span>
-            <span class="font-display text-xl font-medium tracking-tight">{{ personal.name }}</span>
+            <span class="grid h-9 w-9 place-items-center rounded-xl bg-ink font-mono text-xs font-semibold text-bg">MP</span>
+            <span class="font-display text-xl font-bold tracking-tight">{{ personal.name }}</span>
           </a>
           <p class="mt-4 max-w-sm text-sm leading-relaxed text-ink-soft">
-            Junior Web Developer and Computer Science student building responsive, user-friendly web applications with Vue.js, React.js, Laravel and MySQL.
+            Junior Web Developer and Computer Science student building responsive, user-friendly web applications with Vue.js, React.js, Laravel, Spring Boot and PostgreSQL.
           </p>
         </div>
 

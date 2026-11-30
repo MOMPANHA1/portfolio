@@ -6,6 +6,7 @@
  */
 import {
   Blocks,
+  Container,
   Code2,
   Database,
   GitBranch,
@@ -21,6 +22,7 @@ import {
 
 export const icons = {
   Blocks,
+  Container,
   Code2,
   Database,
   GitBranch,

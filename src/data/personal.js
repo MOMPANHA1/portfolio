@@ -2,7 +2,8 @@
  * Personal information — the single source of truth for name, contact
  * details and social links used across the whole site.
  */
-import profileImage from '@/assets/images/own.jpg'
+// Web-optimised copy of own.jpg (880px wide). Regenerate it if you change the photo.
+import profileImage from '@/assets/images/portrait.webp'
 
 export const personal = {
   name: 'MOM PANHA',
@@ -12,12 +13,14 @@ export const personal = {
   tagline:
     'I build responsive, user-friendly web applications and enjoy turning ideas into practical digital experiences.',
   intro:
-    'A motivated Junior Web Developer and Computer Science student. I have good experience in building responsive and user-friendly web applications using React.js, Laravel, and MySQL. I enjoy solving technical problems and learning new technologies.',
+    'A motivated Junior Web Developer and Computer Science student. I have good experience in building responsive and user-friendly web applications using React.js, Laravel, Spring Boot, and PostgreSQL. I enjoy solving technical problems and learning new technologies.',
 
-  // Profile photo was cropped from the CV. For the sharpest result, replace
-  // src/assets/images/own.jpg with an original high-resolution photo
-  // (square, at least 640×640).
+  // Portrait shown in the hero (portrait orientation, ~4:5 works best).
   image: profileImage,
+
+  // Shown in the hero "code card" — keep it short and true.
+  currentFocus: 'Spring Boot (ISTAD)',
+  openToWork: true,
 
   email: 'mompanha045@gmail.com',
   phone: '+855 967189023',
@@ -27,17 +30,22 @@ export const personal = {
   nationality: 'Cambodian',
 
   // Drop your CV into /public/cv and update this path.
-  // A PDF is recommended, e.g. '/cv/Mom-Panha-CV.pdf'.
   cv: {
-    url: '/cv/Mom-Panha-CV.png',
-    fileName: 'Mom-Panha-CV.png',
+    url: '/cv/MOMPANHA.pdf',
+    fileName: 'MOMPANHA.pdf',
   },
 
-  heroBadges: ['Vue.js', 'React.js', 'Laravel', 'MySQL', 'Spring Boot', 'Tailwind CSS'],
+  heroBadges: ['Vue.js', 'React.js', 'Laravel', 'Spring Boot', 'PostgreSQL', 'Docker', 'Tailwind CSS'],
 
-  // TODO: paste your real profile URLs. Links with an empty `url` are hidden.
+  // "At a glance" strip under the hero. Values come from the CV / cover letter.
+  stats: [
+    { value: '1+', label: 'Year of professional experience' },
+    { value: 'B.Sc.', label: 'Computer Science, RUPP' },
+    { value: '4', label: 'Additional training programs' },
+  ],
+
   socials: [
-    { name: 'Facebook', label: 'PANHA MOM', icon: 'facebook', url: 'https://www.facebook.com/' },
+    { name: 'Facebook', label: 'PANHA MOM', icon: 'facebook', url: 'https://www.facebook.com/share/1Fqk5yySez/?mibextid=wwXIfr' },
     { name: 'GitHub', label: 'GitHub', icon: 'github', url: 'https://github.com/MOMPANHA1' },
     { name: 'LinkedIn', label: 'LinkedIn', icon: 'linkedin', url: '' },
   ],
@@ -46,7 +54,7 @@ export const personal = {
 export const about = {
   paragraphs: [
     'I am a motivated Junior Web Developer and Computer Science student with practical experience in frontend development and web application development.',
-    'I have experience creating responsive user interfaces, developing backend integrations, working with RESTful APIs, and managing databases.',
+    'I have experience creating responsive user interfaces, developing backend integrations, and managing databases.',
     'I enjoy solving technical challenges, collaborating with development teams, and continuously improving my programming skills.',
     'I am currently interested in opportunities where I can contribute my technical knowledge, develop my professional experience, and grow as a software developer.',
   ],

@@ -18,7 +18,7 @@ npm run preview    # preview the production build locally
 
 ```
 public/
-  cv/Mom-Panha-CV.png     ← downloadable CV (replace with your PDF)
+  cv/MOMPANHA.pdf     ← downloadable CV (replace with your PDF)
   favicon.svg, og-image.png, preloader.css
 src/
   assets/
@@ -60,7 +60,7 @@ All text lives in `src/data/`. Components only render it, so you rarely need to 
 2. **Social links:** in `personal.js → socials`, set your real Facebook profile URL
    (currently `https://www.facebook.com/`) and add GitHub / LinkedIn URLs if you have them.
    Links with an empty `url` are not shown.
-3. **CV:** put a PDF in `public/cv/` (e.g. `Mom-Panha-CV.pdf`) and update `personal.cv`.
+3. **CV:** put a PDF in `public/cv/` (e.g. `MOMPANHA.pdf`) and update `personal.cv`.
    The current file is the CV image you provided.
 4. **Profile photo:** `src/assets/images/own.jpg` was cropped from the CV image and is
    low-resolution. Replace it with an original square photo (≥ 640×640) for a sharper result.

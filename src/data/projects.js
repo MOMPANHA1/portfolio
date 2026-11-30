@@ -2,7 +2,7 @@
  * PROJECTS — edit this file to showcase your real work.
  *
  * The entries below are PLACEHOLDERS, not real projects. Replace each one
- * with a real project (or delete it). While `placeholder: true`, the card
+ * with a real project (or delete it). While `placeholder: false`, the card
  * shows a small "Sample" label so it is never mistaken for real work.
  *
  * Fields
@@ -19,51 +19,79 @@
  *  - placeholder  Set to false (or remove) once the entry is real
  */
 
-export const projectCategories = ['Web Applications', 'Admin Dashboards', 'E-commerce', 'Personal Projects']
+import tourApiImg from '@/assets/images/projects/tour-api.webp'
+import foodDashboardImg from '@/assets/images/projects/food-dashboard.webp'
+import ecommerceImg from '@/assets/images/projects/ecommerce.webp'
+
+export const projectCategories = ['Backend Development', 'Admin Dashboards', 'E-commerce', 'Personal Projects']
+
 
 export const projects = [
   {
-    title: 'Web Application — Project Title',
-    category: 'Web Applications',
+    title: 'Tour Management REST API',
+    category: 'Backend Development',
     description:
-      'Short description of the problem this application solves, the main features, and your role in building it.',
-    tech: ['Vue.js', 'Tailwind CSS', 'Laravel API'],
-    image: null,
-    github: '',
+      'A RESTful API designed to manage tour packages, destinations, bookings, and customer information. Built with Spring Boot and PostgreSQL, featuring secure authentication and role-based access control using Keycloak. Containerized with Docker for consistent deployment.',
+    tech: [
+      'Spring Boot',
+      'PostgreSQL',
+      'Keycloak',
+      'Docker',
+    ],
+    image: tourApiImg,
+    github: 'https://github.com/MOMPANHA1/tour-management-spring',
     demo: '',
-    placeholder: true,
+    placeholder: false,
   },
   {
-    title: 'Admin Dashboard — Project Title',
+    title: 'Food Delivery Management Dashboard',
     category: 'Admin Dashboards',
     description:
-      'Describe the dashboard: who uses it, what data it manages, and which UI or performance improvements you made.',
-    tech: ['Laravel', 'Tailwind CSS', 'MySQL'],
-    image: null,
-    github: '',
+      'An administrative dashboard for managing food delivery operations, including orders, merchants, products, categories, and delivery activities. Developed responsive management interfaces with Laravel, JavaScript, and Tailwind CSS.',
+    tech: [
+      'Laravel',
+      'PHP',
+      'JavaScript',
+      'Tailwind CSS',
+    ],
+    image: foodDashboardImg,
+    github: 'https://github.com/turbotechlabs/red-ant-mobile-admin',
     demo: '',
-    placeholder: true,
+    placeholder: false,
   },
   {
-    title: 'E-commerce — Project Title',
+    title: 'E-commerce Management System',
     category: 'E-commerce',
     description:
-      'Describe the store: platform used, customisations you made, and what the shopping experience looks like.',
-    tech: ['OpenCart', 'PHP', 'MySQL'],
-    image: null,
+      'An e-commerce platform focused on online product management and shopping experiences. Explored different e-commerce technologies, including OpenCart, WordPress, and Joomla, alongside modern frontend development using React.js and Vue.js. Includes product browsing, shopping cart, and PayPal payment integration.',
+    tech: [
+      'OpenCart',
+      'WordPress',
+      'Joomla',
+      'React.js',
+      'Vue.js',
+      'PayPal',
+    ],
+    image: ecommerceImg,
     github: '',
-    demo: '',
-    placeholder: true,
+    demo: 'https://orinschool.com/',
+    placeholder: false,
   },
   {
-    title: 'Personal Project — Project Title',
+    title: 'Personal Portfolio Website',
     category: 'Personal Projects',
     description:
-      'Describe a project you built to learn or experiment: the idea, what you learned, and the technologies involved.',
-    tech: ['React.js', 'JavaScript', 'CSS3'],
+      'A responsive personal portfolio website showcasing my development skills, technical experience, and selected projects. Designed with a clean user interface, smooth interactions, and responsive layouts to provide a professional online presence.',
+    tech: [
+      'Vue.js',
+      'JavaScript',
+      'Tailwind CSS',
+      'Responsive Design',
+    ],
     image: null,
-    github: '',
+    github: 'https://github.com/MOMPANHA1/portfolio',
     demo: '',
-    placeholder: true,
+    placeholder: false,
   },
-]
+];
+

@@ -44,8 +44,9 @@
   --color-accent-soft: var(--accent-soft);
   --color-brown: var(--brown);
 
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @layer base {
@@ -91,6 +92,24 @@
 
   .chip {
     @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-ink-soft;
+  }
+
+  /* Monospace "code" tag — used for technologies */
+  .tag {
+    @apply inline-flex items-center rounded-md border border-line bg-bg px-2.5 py-1 font-mono text-xs font-medium text-ink-soft transition;
+  }
+
+  /* Monospace label — section numbers, meta info */
+  .label-mono {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.14em] text-ink-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-ink px-5 py-3 text-sm font-semibold text-bg transition hover:-translate-y-0.5 hover:bg-accent hover:text-white;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-surface px-5 py-3 text-sm font-semibold text-ink transition hover:-translate-y-0.5 hover:border-ink;
   }
 
   .field {

@@ -13,13 +13,13 @@ export const skillGroups = [
     title: 'Backend Development',
     icon: 'Server',
     description: 'Server-side logic, authentication and API design.',
-    skills: ['PHP', 'Laravel', 'RESTful APIs'],
+    skills: ['PHP', 'Laravel', 'Spring Boot'],
   },
   {
     title: 'Database Management',
     icon: 'Database',
     description: 'Relational data modelling and queries.',
-    skills: ['MySQL'],
+    skills: ['PostgreSQL'],
   },
   {
     title: 'CMS & E-commerce',
@@ -28,10 +28,10 @@ export const skillGroups = [
     skills: ['WordPress', 'Joomla', 'OpenCart'],
   },
   {
-    title: 'Version Control & Tools',
-    icon: 'GitBranch',
-    description: 'Clean history and collaborative workflows.',
-    skills: ['Git', 'GitHub'],
+    title: 'DevOps & Tools',
+    icon: 'Container',
+    description: 'Version control and containerised deployment.',
+    skills: ['Git', 'GitHub', 'Docker'],
   },
 ]
 

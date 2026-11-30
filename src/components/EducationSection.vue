@@ -7,7 +7,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
 <template>
   <section id="education" class="section bg-surface/60">
     <div class="container-page">
-      <SectionHeading eyebrow="Education" title="Always learning, on campus and beyond." />
+      <SectionHeading index="05" eyebrow="Education" title="Always learning, on campus and beyond." />
 
       <div class="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-14">
         <!-- Degree timeline -->
@@ -23,7 +23,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
               <span class="inline-flex rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold text-accent">
                 {{ ed.period }}
               </span>
-              <h3 class="mt-4 font-display text-2xl font-medium leading-snug">{{ ed.school }}</h3>
+              <h3 class="mt-4 font-display text-2xl font-bold leading-snug">{{ ed.school }}</h3>
               <p class="mt-2 font-semibold">{{ ed.degree }}</p>
               <p class="mt-1 text-ink-soft">
                 Major: <span class="font-semibold text-brown">{{ ed.major }}</span>

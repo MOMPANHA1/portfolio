@@ -19,7 +19,7 @@ const countFor = (f) => (f === 'All' ? projects.length : projects.filter((p) => 
   <section id="projects" class="section">
     <div class="container-page">
       <SectionHeading
-        eyebrow="Projects"
+        index="04" eyebrow="Projects"
         title="Selected work & project experience."
         description="Web applications, admin dashboards and CMS work from my academic, personal and professional projects."
       />
@@ -30,7 +30,7 @@ const countFor = (f) => (f === 'All' ? projects.length : projects.filter((p) => 
           v-for="(item, i) in projectExperience"
           :key="item.title"
           v-reveal="{ delay: i * 70 }"
-          class="rounded-2xl border border-line bg-bg-alt/50 p-5 transition hover:bg-surface"
+          class="rounded-2xl border border-line bg-bg-alt/50 p-5 transition hover:bg-surface sm:last:col-span-2 lg:last:col-span-1"
         >
           <component :is="getIcon(item.icon)" :size="22" class="text-accent" aria-hidden="true" />
           <h3 class="mt-4 font-bold">{{ item.title }}</h3>

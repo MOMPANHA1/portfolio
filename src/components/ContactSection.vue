@@ -125,7 +125,7 @@ const inputClass = (f) => ['field', errors[f] ? 'border-red-400 focus:border-red
   <section id="contact" class="section">
     <div class="container-page">
       <SectionHeading
-        eyebrow="Contact"
+        index="06" eyebrow="Contact"
         title="Let's Work Together"
         description="I'm open to Junior Web Developer opportunities, collaborations, and exciting projects. Feel free to contact me."
       />

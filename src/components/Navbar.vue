@@ -46,12 +46,12 @@ function onKeydown(e) {
         @click.prevent="go('home')"
       >
         <span
-          class="grid h-9 w-9 place-items-center rounded-xl bg-ink font-display text-sm font-semibold text-bg transition group-hover:rotate-[-6deg] group-hover:bg-accent group-hover:text-white"
+          class="grid h-9 w-9 place-items-center rounded-xl bg-ink font-mono text-xs font-semibold text-bg transition group-hover:rotate-[-6deg] group-hover:bg-accent group-hover:text-white"
         >
           MP
         </span>
-        <span class="font-display text-lg font-medium tracking-tight">
-          Mom<span class="text-accent">.</span>Panha
+        <span class="font-display text-lg font-bold tracking-tight">
+          Mom Panha<span class="text-accent">.</span>
         </span>
       </a>
 
@@ -92,7 +92,7 @@ function onKeydown(e) {
         <a
           :href="personal.cv.url"
           :download="personal.cv.fileName"
-          class="hidden items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-bg transition hover:bg-accent hover:text-white sm:inline-flex"
+          class="hidden items-center gap-2 rounded-xl bg-ink px-4 py-2.5 text-sm font-semibold text-bg transition hover:bg-accent hover:text-white sm:inline-flex"
         >
           <Download :size="16" />
           Download CV

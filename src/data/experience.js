@@ -29,9 +29,9 @@ export const projectExperience = [
     text: 'Designed and developed responsive user interfaces using React.js and modern CSS practices.',
   },
   {
-    icon: 'ShieldCheck',
-    title: 'APIs & Auth',
-    text: 'Built RESTful backend APIs, user authentication, and data management systems using Laravel and MySQL.',
+    icon: 'Container',
+    title: 'Spring Boot & Docker',
+    text: 'Deployed Spring Boot projects with Docker, using PostgreSQL as the database.',
   },
   {
     icon: 'Blocks',

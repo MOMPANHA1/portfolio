@@ -8,7 +8,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
   <section id="skills" class="section">
     <div class="container-page">
       <SectionHeading
-        eyebrow="Technical Skills"
+        index="02" eyebrow="Technical Skills"
         title="Tools I use to build for the web."
         description="From pixel-level frontend work to APIs and databases — the technologies I work with day to day."
       />
@@ -37,7 +37,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
             <li
               v-for="skill in group.skills"
               :key="skill"
-              class="rounded-lg border border-line bg-bg px-3 py-1.5 text-sm font-medium transition hover:border-accent hover:bg-accent-soft hover:text-accent"
+              class="tag px-3 py-1.5 text-[13px] text-ink hover:border-accent hover:bg-accent-soft hover:text-accent"
             >
               {{ skill }}
             </li>
