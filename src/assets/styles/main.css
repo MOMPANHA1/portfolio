@@ -1,0 +1,137 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode: <html class="dark"> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------
+   Design tokens
+   Semantic colors are CSS variables so dark mode swaps them in one
+   place — components use bg-surface / text-ink etc. and never need
+   per-element dark: overrides for the base palette.
+------------------------------------------------------------------- */
+:root {
+  --bg: #f5f2ec;          /* primary background (warm off-white) */
+  --bg-alt: #e5ded1;      /* secondary background (beige) */
+  --surface: #ffffff;     /* cards */
+  --ink: #1e1e1e;         /* primary text */
+  --ink-soft: #666666;    /* secondary text */
+  --line: #e8e2d8;        /* borders */
+  --accent: #4f83e8;      /* blue accent */
+  --accent-soft: #e6eefc;
+  --brown: #6b5442;       /* dark brown, from the CV */
+}
+
+.dark {
+  --bg: #14120f;
+  --bg-alt: #1c1916;
+  --surface: #221f1b;
+  --ink: #f2eee7;
+  --ink-soft: #a8a196;
+  --line: #322d27;
+  --accent: #7aa3f0;
+  --accent-soft: #1f2a3f;
+  --brown: #c9ad93;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-alt: var(--bg-alt);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-brown: var(--brown);
+
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* keep section titles clear of the sticky navbar */
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .section {
+    @apply py-20 sm:py-28;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-surface shadow-[0_1px_2px_rgba(30,30,30,0.04),0_8px_24px_-12px_rgba(30,30,30,0.08)];
+  }
+
+  .card-hover {
+    @apply transition duration-300 hover:-translate-y-1 hover:shadow-[0_2px_4px_rgba(30,30,30,0.04),0_18px_40px_-16px_rgba(30,30,30,0.18)];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-ink-soft;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-bg px-4 py-3 text-sm text-ink placeholder:text-ink-soft/60 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/15;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Scroll reveal (driven by the v-reveal directive)
+------------------------------------------------------------------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+[data-reveal='left'] { transform: translateX(-24px); }
+[data-reveal='right'] { transform: translateX(24px); }
+[data-reveal='zoom'] { transform: scale(0.96); }
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Preloader styles are inlined in index.html so they apply before this file loads. */
+
+/* Floating hero blobs */
+@keyframes float-slow {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(10px, -14px); }
+}
+.animate-float-slow { animation: float-slow 9s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  [data-reveal] { opacity: 1; transform: none; }
+}

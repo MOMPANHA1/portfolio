@@ -1,0 +1,9 @@
+/* Critical preloader styles — loaded directly by index.html so they apply
+   before the main CSS bundle. */
+#preloader { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #f5f2ec; transition: opacity .45s ease, visibility .45s ease; }
+.dark #preloader { background: #14120f; }
+#preloader.is-hidden { opacity: 0; visibility: hidden; }
+.preloader-mark { font: 600 2rem 'Fraunces', Georgia, serif; color: #1e1e1e; animation: pulse-mark 1s ease-in-out infinite alternate; }
+.dark .preloader-mark { color: #f2eee7; }
+@keyframes pulse-mark { from { opacity: .35; transform: scale(.96); } to { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .preloader-mark { animation: none; } }
