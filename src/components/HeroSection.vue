@@ -4,6 +4,7 @@ import { ArrowRight, Download, Mail, MapPin } from 'lucide-vue-next'
 import { personal } from '@/data/personal'
 import { skillGroups } from '@/data/skills'
 import SocialIcon from '@/components/ui/SocialIcon.vue'
+import ParticleNetwork from '@/components/ui/ParticleNetwork.vue'
 import { scrollToSection } from '@/utils/scroll'
 
 const socials = computed(() => personal.socials.filter((s) => s.url))
@@ -18,11 +19,12 @@ const stackPreview = personal.heroBadges.slice(0, 3)
 
 <template>
   <section id="home" class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
-    <!-- Subtle background: faint grid fading out, one soft glow -->
-    <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
-      <div
-        class="absolute inset-0 opacity-60 [background-image:linear-gradient(var(--line)_1px,transparent_1px),linear-gradient(90deg,var(--line)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,black,transparent)]"
-      />
+    <!-- Background: particle network (fine nodes + hairlines), fading out at the bottom, one soft glow -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 -z-10 [mask-image:linear-gradient(to_bottom,black_70%,transparent)]"
+    >
+      <ParticleNetwork />
       <div class="absolute -top-40 right-[-10%] h-[30rem] w-[30rem] rounded-full bg-accent/10 blur-3xl" />
     </div>
 

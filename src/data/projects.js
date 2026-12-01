@@ -89,8 +89,8 @@ export const projects = [
       'Responsive Design',
     ],
     image: null,
-    github: 'https://mompanha.mompanha045.workers.dev/',
-    demo: '',
+    github: '',
+    demo: 'https://mompanha.mompanha045.workers.dev/',
     placeholder: false,
   },
 ];
