@@ -21,7 +21,10 @@ const contactItems = [
   { label: 'Phone', value: personal.phone, href: personal.phoneHref, icon: Phone },
   { label: 'Location', value: personal.location, href: null, icon: MapPin },
 ]
-const facebook = personal.socials.find((s) => s.icon === 'facebook')
+// Social accounts shown as contact cards (in this order), if they have a URL
+const messaging = ['telegram', 'facebook']
+  .map((icon) => personal.socials.find((s) => s.icon === icon && s.url))
+  .filter(Boolean)
 
 /* ---------------- Form state & validation ---------------- */
 const form = reactive({ name: '', email: '', subject: '', message: '', website: '' }) // website = honeypot
@@ -151,18 +154,19 @@ const inputClass = (f) => ['field', errors[f] ? 'border-red-400 focus:border-red
           </component>
 
           <a
-            v-if="facebook"
-            :href="facebook.url"
+            v-for="m in messaging"
+            :key="m.name"
+            :href="m.url"
             target="_blank"
             rel="noopener noreferrer"
             class="card card-hover group flex items-center gap-4 p-5"
           >
             <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent transition group-hover:bg-accent group-hover:text-white">
-              <SocialIcon name="facebook" :size="20" />
+              <SocialIcon :name="m.icon" :size="20" />
             </span>
             <div>
-              <p class="text-xs font-semibold uppercase tracking-wider text-ink-soft">Facebook</p>
-              <p class="font-semibold">{{ facebook.label }}</p>
+              <p class="text-xs font-semibold uppercase tracking-wider text-ink-soft">{{ m.name }}</p>
+              <p class="font-semibold">{{ m.label }}</p>
             </div>
           </a>
 

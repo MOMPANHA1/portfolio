@@ -46,6 +46,7 @@ export const personal = {
 
   socials: [
     { name: 'Facebook', label: 'PANHA MOM', icon: 'facebook', url: 'https://www.facebook.com/share/1Fqk5yySez/?mibextid=wwXIfr' },
+    { name: 'Telegram', label: '@PANHA_MOM', icon: 'telegram', url: 'https://t.me/PANHA_MOM' },
     { name: 'GitHub', label: 'GitHub', icon: 'github', url: 'https://github.com/MOMPANHA1' },
     { name: 'LinkedIn', label: 'LinkedIn', icon: 'linkedin', url: '' },
   ],
